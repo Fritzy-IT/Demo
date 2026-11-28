@@ -1,0 +1,71 @@
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.site-header,
+.page,
+.features,
+.site-footer {
+  width: 100%;
+  max-width: var(--container);
+  margin-inline: auto;
+}
+
+/* Header */
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px var(--space-lg);
+}
+
+/* Hero + showcase grid */
+.page {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  gap: var(--space-xl);
+  align-items: center;
+  padding: 24px var(--space-lg) 64px;
+}
+
+/* Feature row */
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-md);
+  padding: 0 var(--space-lg) 72px;
+}
+
+.site-footer {
+  border-top: 1px solid var(--line);
+  padding: 24px var(--space-lg);
+  text-align: center;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+@media (max-width: 900px) {
+  .page {
+    grid-template-columns: 1fr;
+    gap: 44px;
+    padding-top: 8px;
+  }
+
+  .features {
+    grid-template-columns: 1fr;
+  }
+
+  .site-header,
+  .page,
+  .features,
+  .site-footer {
+    padding-inline: 22px;
+  }
+
+  .nav {
+    display: none;
+  }
+}

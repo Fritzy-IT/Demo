@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Lost & Found — report lost items, list found items, and reunite people with their belongings." />
+  <title>Lost &amp; Found — Welcome</title>
+
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="brand">
+      <span class="brand__mark" aria-hidden="true">🔎</span>
+      <span class="brand__name">Lost &amp; Found</span>
+    </div>
+
+    <nav class="nav" aria-label="Primary">
+      <a class="nav__link" href="#how">How it works</a>
+      <a class="nav__link" href="#browse">Browse items</a>
+      <a class="nav__link" href="#about">About</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <section class="hero">
+      <p class="pill">
+        <span class="pill__dot" aria-hidden="true"></span>
+        Reuniting people with their belongings
+      </p>
+
+      <h1 class="hero__title">
+        Lost something?<br />
+        <span class="hero__title-grad">Let's get it back.</span>
+      </h1>
+
+      <p class="hero__lead">
+        Lost &amp; Found is a community-driven platform where people report what
+        they've misplaced and what they've picked up. Post an item, browse reports,
+        and we'll flag the matches for you.
+      </p>
+
+       <div class="cta-row">
+        <a class="btn btn--primary" href="signup.html">Sign up</a>
+        <a class="btn btn--ghost" href="auth.html#login">Log in</a>
+      </div>
+
+
+
+
+      <dl class="stats">
+        <div class="stat">
+          <dt class="stat__label">Items reported</dt>
+          <dd class="stat__value">12,480</dd>
+        </div>
+        <div class="stat">
+          <dt class="stat__label">Successfully returned</dt>
+          <dd class="stat__value">8,913</dd>
+        </div>
+        <div class="stat">
+          <dt class="stat__label">Recovery rate</dt>
+          <dd class="stat__value">71%</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="showcase" id="browse">
+      <div class="card">
+        <div class="card__head">
+          <h2 class="card__title">Recently reported</h2>
+          <span class="badge badge--lost">Live</span>
+        </div>
+
+        <!-- Populated by js/render-items.js -->
+        <ul class="item-list" id="recent-items"></ul>
+
+        <div class="card__foot">
+          <span class="card__updated" id="updated-at">Updated just now</span>
+          <a class="card__link" href="#browse">View all reports →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <section class="features" id="how">
+    <article class="feature">
+      <div class="feature__icon" aria-hidden="true">📝</div>
+      <h3 class="feature__title">Post in seconds</h3>
+      <p class="feature__text">
+        Describe the item, drop a location and a photo. Your report goes live immediately.
+      </p>
+    </article>
+
+    <article class="feature">
+      <div class="feature__icon" aria-hidden="true">🔗</div>
+      <h3 class="feature__title">Smart matching</h3>
+      <p class="feature__text">
+        Our matching engine compares lost and found reports to surface likely owners automatically.
+      </p>
+    </article>
+
+    <article class="feature">
+      <div class="feature__icon" aria-hidden="true">🔒</div>
+      <h3 class="feature__title">Safe handover</h3>
+      <p class="feature__text">
+        Chat within the platform and arrange a pickup point. Contact details stay private until you decide.
+      </p>
+    </article>
+  </section>
+
+  <footer class="site-footer" id="about">
+    <p>© 2026 Lost &amp; Found · Built for people who want their stuff back.</p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/render-items.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

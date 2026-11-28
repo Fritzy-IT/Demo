@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Create your Lost & Found account to report lost and found items." />
+  <title>Create your account — Lost &amp; Found</title>
+
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <span class="brand__mark" aria-hidden="true">🔎</span>
+      <span class="brand__name">Lost &amp; Found</span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a class="nav__link" href="auth.html#login">Log in</a>
+    </nav>
+  </header>
+
+  <main class="signup">
+    <div class="signup__card">
+
+      <!-- ============ FORM ============ -->
+      <div id="signup-view">
+        <h1 class="signup__title">Create your account</h1>
+        <p class="signup__sub">
+          One account lets you report lost items, post what you've found,
+          and get matched with the owner.
+        </p>
+
+        <div class="form-banner" id="form-banner" hidden></div>
+
+        <form id="signup-form" novalidate>
+          <div class="field-row">
+            <div class="field">
+              <label class="field__label" for="first-name">First name</label>
+              <input class="field__input" id="first-name" name="firstName" type="text"
+                     autocomplete="given-name" placeholder="First Name" required />
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="last-name">Last name</label>
+              <input class="field__input" id="last-name" name="lastName" type="text"
+                     autocomplete="family-name" placeholder="Last Name" required />
+            </div>
+          </div>
+
+          <div class="field">
+            <label class="field__label" for="email">Email address</label>
+            <input class="field__input" id="email" name="email" type="email"
+                   autocomplete="email" placeholder="you@example.com" required />
+            <p class="field__hint">We'll send a verification link to this address.</p>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label class="field__label" for="password">Password</label>
+              <input class="field__input" id="password" name="password" type="password"
+                     autocomplete="new-password" placeholder="At least 8 characters" required />
+              <div class="strength" id="strength-bars" aria-hidden="true">
+                <span class="strength__bar"></span>
+                <span class="strength__bar"></span>
+                <span class="strength__bar"></span>
+                <span class="strength__bar"></span>
+              </div>
+              <p class="strength__label" id="strength-label" role="status">Enter a password</p>
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="confirm">Confirm password</label>
+              <input class="field__input" id="confirm" name="confirm" type="password"
+                     autocomplete="new-password" placeholder="Repeat password" required />
+            </div>
+          </div>
+
+          <div class="field">
+            <label class="field__label" for="username">Username <span style="color:var(--muted);font-weight:400;">(optional)</span></label>
+            <input class="field__input" id="username" name="username" type="text"
+                   autocomplete="username" placeholder="Username" />
+            <p class="field__hint">Shown on your reports if you don't want your full name public.</p>
+          </div>
+
+          <label class="check-row">
+            <input type="checkbox" name="terms" required />
+            <span>I agree to the <a class="auth__link" href="#terms">Terms of Use</a>
+            and <a class="auth__link" href="#privacy">Privacy Policy</a>.</span>
+          </label>
+
+          <button class="btn btn--primary signup__submit" type="submit" id="signup-submit">
+            Create account
+          </button>
+        </form>
+
+        <p class="signup__alt">
+          Already have an account?
+          <a class="auth__link" href="auth.html#login">Log in</a>
+        </p>
+      </div>
+
+      <!-- ============ SUCCESS ============ -->
+      <div id="success-view" hidden>
+        <div class="success">
+          <div class="success__icon" aria-hidden="true">✓</div>
+          <h1 class="success__title">Account created</h1>
+          <p class="success__text">
+            We've sent a verification link to
+            <strong id="success-email"></strong>. Confirm your email to finish
+            setting up your account.
+          </p>
+          <div class="success__actions">
+            <a class="btn btn--primary" href="index.html">Go to home</a>
+            <a class="btn btn--ghost" href="auth.html#login">Log in now</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="js/signup.js"></script>
+</body>
+</html>

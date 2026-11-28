@@ -11,12 +11,33 @@
   <link rel="stylesheet" href="css/base.css" />
   <link rel="stylesheet" href="css/layout.css" />
   <link rel="stylesheet" href="css/components.css" />
+
+  <style>
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand__logo {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      border: none;
+      object-fit: cover;
+      display: block;
+      flex-shrink: 0;
+    }
+  </style>
 </head>
 <body>
 
   <header class="site-header">
     <div class="brand">
-      <span class="brand__mark" aria-hidden="true">🔎</span>
+      <img
+        class="brand__logo"
+        src="https://scontent.fmnl17-8.fna.fbcdn.net/v/t1.15752-9/934047506_999493516559679_8059254095195828985_n.jpg?stp=dst-jpg_tt6&cstp=mx1672x941&ctp=s1672x941&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeHBVMQn7yLseHMtKQ26M_eA4MNENS5ftVzgw0Q1Ll-1XB6zRyNvDsxbjjdGt6CM7oPebfQyht5XfJPecNco6I_L&_nc_ohc=Yp17ARfbfVMQ7kNvwHPjXcC&_nc_oc=AdpLjYEeUb35lnSqPdVZflMl520AN1jozyL2Owj-SIXecSpn8JvP0DpsyJX1T5jiWOw&_nc_zt=23&_nc_ht=scontent.fmnl17-8.fna&_nc_ss=7b3a8&oh=03_Q7cD7AElbCaE0uNT4EMIxnn4x3zGjTPYbxfRk6kjpvNO1YT6eg&oe=6B31EC7C"
+        alt="Lost &amp; Found logo"
+      />
       <span class="brand__name">Lost &amp; Found</span>
     </div>
 
@@ -45,13 +66,10 @@
         and we'll flag the matches for you.
       </p>
 
-       <div class="cta-row">
+      <div class="cta-row">
         <a class="btn btn--primary" href="signup.html">Sign up</a>
         <a class="btn btn--ghost" href="auth.html#login">Log in</a>
       </div>
-
-
-
 
       <dl class="stats">
         <div class="stat">

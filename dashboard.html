@@ -249,7 +249,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 (function(){
   "use strict";
 
-  /* ============ DEMO CREDENTIALS — pansamantala lang ============ */
+  /* ============ DEMO CREDENTIALS — ============ */
   var DEMO = { email: "demo@lostfound.test", password: "Demo1234" };
 
   /* ============ Seed feed data ============ */
@@ -374,7 +374,7 @@ button{font:inherit;color:inherit;cursor:pointer}
     } catch (err) {}
   }
 
-  /* ============ Direct login fallback (kung binuksan nang direkta ang dashboard.html) ============ */
+  /* ============ Direct login fallback  ============ */
   function setError(input, msg){
     input.setAttribute("aria-invalid","true");
     var f = input.closest(".field");
@@ -479,7 +479,7 @@ button{font:inherit;color:inherit;cursor:pointer}
       return;
     }
 
-    // TODO: palitan ito ng tunay na page o modal
+  
     console.log("Menu action:", action);
     alert("Nasa menu: " + action.replace(/-/g," ") + "\n\nPansamantala lang ito — wala pang page.");
   });

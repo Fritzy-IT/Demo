@@ -1,8 +1,4 @@
-/**
- * Sign-up page logic: validation, password strength, submit.
- * The submit handler simulates a request — replace simulateSignup()
- * with a real fetch() to your API.
- */
+
 (function () {
   "use strict";
 
